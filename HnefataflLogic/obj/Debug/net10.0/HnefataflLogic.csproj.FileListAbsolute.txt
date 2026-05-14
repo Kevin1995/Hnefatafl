@@ -1,0 +1,11 @@
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\bin\Debug\net10.0\HnefataflLogic.deps.json
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\bin\Debug\net10.0\HnefataflLogic.dll
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\bin\Debug\net10.0\HnefataflLogic.pdb
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\obj\Debug\net10.0\HnefataflLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\obj\Debug\net10.0\HnefataflLogic.AssemblyInfoInputs.cache
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\obj\Debug\net10.0\HnefataflLogic.AssemblyInfo.cs
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\obj\Debug\net10.0\HnefataflLogic.csproj.CoreCompileInputs.cache
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\obj\Debug\net10.0\HnefataflLogic.dll
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\obj\Debug\net10.0\refint\HnefataflLogic.dll
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\obj\Debug\net10.0\HnefataflLogic.pdb
+C:\Users\Kevin\Desktop\Hnefatafl\Hnefatafl\HnefataflLogic\obj\Debug\net10.0\ref\HnefataflLogic.dll
